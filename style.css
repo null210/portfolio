@@ -199,12 +199,95 @@ main {
 
 /* View Sections */
 .tab-content {
-  display: none;
+  display: block;
   animation: fadeIn 0.25s ease-out;
 }
 
 .tab-content.active {
   display: block;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  html[data-theme="dark"] {
+    --bg-primary: #fff;
+    --bg-secondary: #fff;
+    --bg-tertiary: #f3f4f6;
+    --text-primary: #111827;
+    --text-secondary: #374151;
+    --text-muted: #4b5563;
+    --border-color: #d1d5db;
+    --card-bg: #fff;
+    --badge-bg: #f3f4f6;
+    --badge-text: #374151;
+    --diagram-bg: #f9fafb;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #111827 !important;
+    font-size: 10pt;
+    min-height: 0;
+  }
+
+  body {
+    display: block;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  header,
+  footer,
+  .page-navigation-bar,
+  .hero-buttons,
+  .card-action,
+  .lightbox-modal {
+    display: none !important;
+  }
+
+  main {
+    max-width: none;
+    padding: 0;
+  }
+
+  .tab-content,
+  .tab-content.active {
+    display: block !important;
+    animation: none;
+  }
+
+  .doc-article,
+  .project-card,
+  .diagram-container,
+  .doc-img-container,
+  table,
+  blockquote {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .doc-article {
+    padding: 1rem 0;
+    border: 0;
+  }
+
+  #dongnebangne,
+  #custom-fairytale,
+  #arkblock,
+  #resume-auto,
+  #zavic {
+    break-before: page;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 @keyframes fadeIn {

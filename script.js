@@ -112,8 +112,9 @@ function initNavigation() {
       navTabsContainer.classList.remove("mobile-open");
     }
 
-    // Scroll to top of content
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    // Keep every section visible and navigate to the selected section.
+    const target = document.getElementById(targetId);
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
 
     // Render Mermaid diagrams in the active tab if not already rendered
     renderActiveMermaid(targetId);
@@ -165,12 +166,9 @@ function initMermaid() {
 }
 
 const renderedTabs = new Set();
-function renderActiveMermaid(tabId) {
+function renderActiveMermaid() {
   if (typeof mermaid === "undefined") return;
-  const activeContainer = document.getElementById(tabId);
-  if (!activeContainer) return;
-
-  const diagrams = activeContainer.querySelectorAll(".mermaid:not([data-processed='true'])");
+  const diagrams = document.querySelectorAll(".mermaid:not([data-processed='true'])");
   if (diagrams.length > 0) {
     // Run mermaid on visible container
     mermaid.run({
