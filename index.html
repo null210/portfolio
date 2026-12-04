@@ -183,7 +183,7 @@
           <div class="card-header">
             <span class="card-icon">🖐</span>
             <h3 class="card-title">Zavic (자빅)</h3>
-            <p class="card-desc">웹캠 손동작 에어마우스와 LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows/macOS 프로그램</p>
+            <p class="card-desc">웹캠 손동작 에어마우스와 LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows 프로그램</p>
           </div>
           <div class="card-meta">
             <div class="card-meta-item">⏱ 2026.11 ~ 2026.12</div>
@@ -972,7 +972,7 @@ sequenceDiagram
         <div class="table-wrapper"><table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>사람인 API 키가 며칠이 지나도 승인되지 않음</td><td>공고 주소를 모아 넣는 “공고 가져오기” 경로 추가 (직접 크롤링은 약관 위험으로 보류)</td></tr><tr><td>튜닝·피드백 화면이 “공고를 하나씩 평가”하라고 요구해 목적과 충돌</td><td>피드백·튜닝·점수·가중치를 제거하고 사용자 정의 기준 방식으로 교체</td></tr><tr><td>설정 화면에 온보딩 내용이 뒤섞여 이해하기 어려움</td><td>온보딩/설정 역할 분리, 가상 인물 데모 환경 제공</td></tr><tr><td>승인이 여러 단계로 흩어져 번거로움</td><td>승인 한 번으로 메일 발송과 이력서 제출까지 통합</td></tr></tbody></table></div>
         <hr />
         <h2>🌱 결과 및 배운 점</h2>
-        <ul><li>요구사항이 바뀔 때마다 무엇을 빼야 목적에 맞는지 먼저 결정하고 기능을 삭제하는 경험을 했습니다.</li><li>LLM은 판정, 코드는 결정과 안전이라는 책임 분리가 자동화 신뢰성의 핵심임을 배웠습니다.</li><li>사람인 실제 화면, Gmail 로그인, 첫 실제 실행은 아직 확인하지 못했고, 사람인 약관상 계정 제재 가능성이 남아 있습니다.</li></ul>
+        <ul><li>요구사항이 바뀔 때마다 무엇을 빼야 목적에 맞는지 먼저 결정하고 기능을 삭제하는 경험을 했습니다.</li><li>LLM은 판정, 코드는 결정과 안전이라는 책임 분리가 자동화 신뢰성의 핵심임을 배웠습니다.</li></ul>
         <div class="page-navigation-bar">
           <a href="#arkblock" class="page-nav-link" data-switch-tab="arkblock">&larr; 이전 프로젝트: ArkBlock</a>
           <a href="#zavic" class="page-nav-link" data-switch-tab="zavic">다음 프로젝트: Zavic &rarr;</a>
@@ -984,22 +984,35 @@ sequenceDiagram
       <article class="doc-article">
         <div class="doc-header">
           <h1>🖐 Zavic (자빅)</h1>
-          <p class="doc-tagline"><strong>웹캠 손동작 에어마우스 + LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows / macOS 프로그램</strong></p>
+          <p class="doc-tagline"><strong>웹캠 손동작 에어마우스 + LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows 프로그램</strong></p>
           <div class="badges-row"><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/MediaPipe-0097A7" alt="badge" /><img src="https://img.shields.io/badge/faster--whisper-412991" alt="badge" /><img src="https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white" alt="badge" /></div>
         </div>
         <h2>📌 프로젝트 개요</h2>
-        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>개발 기간</strong></td><td>2026.11 ~ 2026.12</td></tr><tr><td><strong>팀 구성</strong></td><td><code>1인</code> (AI 코딩 에이전트 활용)</td></tr><tr><td><strong>내 역할</strong></td><td>기획 · 동작/명령 정책 결정 · 사용자 테스트 기반 개선 · UI 방향 설계</td></tr><tr><td><strong>지원 환경</strong></td><td>Windows 10/11, macOS (GPU 없는 일반 CPU)</td></tr></tbody></table></div>
+        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>개발 기간</strong></td><td>2026.11 ~ 2026.12</td></tr><tr><td><strong>팀 구성</strong></td><td><code>1인</code> (AI 코딩 에이전트 활용)</td></tr><tr><td><strong>내 역할</strong></td><td>기획 · 동작/명령 정책 결정 · 사용자 테스트 기반 개선 · UI 방향 설계</td></tr><tr><td><strong>지원 환경</strong></td><td>Windows 10/11 (GPU 없는 일반 CPU)</td></tr></tbody></table></div>
         <h3>🎯 목적</h3>
         <p>웹캠으로 손을 인식해 마우스·창 배치를 제어하고, “자빅아, 메모장 켜줘”처럼 말하면 같은 말은 항상 같은 동작을 하는 비서를 만드는 것입니다.</p>
         <hr />
         <h2>🧰 기술 스택</h2>
         <div class="table-wrapper"><table><thead><tr><th>구분</th><th>기술</th><th>사용 목적</th></tr></thead><tbody><tr><td>Hand Tracking</td><td>MediaPipe, OpenCV</td><td>손 랜드마크 인식</td></tr><tr><td>Speech</td><td>silero-vad, faster-whisper</td><td>음성 구간 검출, 한국어 인식</td></tr><tr><td>TTS</td><td>edge-tts, pyttsx3</td><td>음성 응답</td></tr><tr><td>UI</td><td>PySide6</td><td>대시보드, 상태 오브 오버레이</td></tr><tr><td>OS 제어</td><td>pycaw, pyautogui, os_adapter</td><td>볼륨·창·앱 제어 (OS별 분리)</td></tr><tr><td>Packaging</td><td>PyInstaller</td><td>설치 없이 실행하는 exe</td></tr></tbody></table></div>
         <hr />
+        <h2>🖥 화면 구성</h2>
+        <div class="doc-img-container">
+          <img src="assets/zavic-main.png" alt="Zavic 메인 화면" class="doc-img" />
+          <div class="doc-img-caption">메인 화면 – 상태를 보여 주는 오브와 마이크·에어마우스·설정 아이콘 (클릭 시 확대)</div>
+        </div>
+        <div class="doc-img-container">
+          <img src="assets/zavic-keyboard.png" alt="Zavic 키보드 입력 화면" class="doc-img" />
+          <div class="doc-img-caption">키보드 입력 화면 – 음성 대신 텍스트로 명령 실행 (클릭 시 확대)</div>
+        </div>
+        <p>실행 화면에는 오브만 깔끔하게 두고, 마이크·에어마우스·키보드 입력·설정은 아이콘으로 옮겼습니다. 키보드 입력은 호출어 없이도 같은 규칙으로 명령을 실행합니다.</p>
+        <hr />
         <h2>💡 핵심 설계</h2>
         <h3>1. “LLM을 쓰지 않는다”는 결정</h3>
-        <ul><li>초기 명세는 로컬 LLM 대화형 비서였지만 <strong>명령은 규칙으로, 지식은 위키로</strong> 방향을 바꿨습니다.</li>
+        <ul><li>초기 명세는 로컬 LLM 대화형 비서였지만 방향을 바꿨습니다.</li>
+        <li><strong>LLM을 쓰지 않은 이유</strong>: 로컬 LLM은 무겁고 사용자의 하드웨어 사양에 크게 좌우됩니다. GPU 없는 일반 PC에서도 같은 품질로 동작하려면 적합하지 않다고 판단했습니다.</li>
+        <li><strong>대신 선택한 방식</strong>: 음성을 인식해 미리 정한 규칙에 대입하고, 해당 명령을 CLI/OS 호출로 실행합니다. 같은 말은 항상 같은 동작을 합니다.</li>
         <li>명령은 <code>Skill</code> 클래스 하나이며, 새 명령은 클래스 추가와 라우터 등록만으로 확장됩니다.</li>
-        <li>지식 질문은 생성하지 않고 Wikipedia·나무위키 문장을 읽고 출처를 말하므로 거짓 정보가 생기지 않습니다. 날씨(기상청)·뉴스도 실제 데이터를 조회합니다.</li></ul>
+        <li>지식 질문은 생성하지 않고 Wikipedia·나무위키 문장을 읽고 출처를 말하므로 거짓 정보가 생기지 않습니다.</li></ul>
         <h3>2. 에어마우스 동작 설계</h3>
         <ul><li>검지로 커서 이동 → 엄지-중지 터치로 클릭 (터치 중 커서 고정)</li>
         <li>검지+중지 이동 = 휴대폰식 스크롤(관성 포함), 세·네 손가락 스와이프 = 창 2·3분할 (두 번 스와이프 시 70:30)</li>
@@ -1008,7 +1021,7 @@ sequenceDiagram
         <h3>3. 위험한 명령은 되묻기</h3>
         <p>종료·재시작은 확인 후 30초 카운트다운(“종료 취소”로 중단), 앱 종료는 강제 종료 없이 정중히 닫기, 파일 열기는 문서·이미지·미디어만 허용하고 탐색기는 닫지 않습니다.</p>
         <h3>4. OS 종속 코드 분리</h3>
-        <p>OS 호출을 <code>os_adapter/</code>(windows / macos)에 모아 macOS 이식 비용을 줄였습니다.</p>
+        <p>OS 호출을 <code>os_adapter/</code>에 모아 OS 종속 코드를 한곳에서 관리합니다.</p>
         <hr />
         <h2>🔥 어려웠던 점 / 해결 방법</h2>
         <div class="table-wrapper"><table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>손가락 튕기기 클릭 오인식, 모션이 둔함</td><td>클릭을 “가리킨 뒤 엄지-중지 터치”로 변경, 터치 중 커서 고정</td></tr><tr><td>클릭이 씹히고 포인터만 움직임</td><td>사용자 테스트로 재현 후 클릭 판정 로직 개선</td></tr><tr><td>“메모장 켜줘”에 브라우저·유튜브까지 실행됨</td><td>명령 라우팅과 허용 목록 방식 정비</td></tr><tr><td>명령 후 알아들었는지 몰라 반복 입력(중복 실행 가설)</td><td>상태 오브와 음성 응답으로 가설 검증</td></tr><tr><td>음성 인식 정확도 낮음, 사람 많은 곳에서 느림</td><td>인식 모델 교체, VAD·자모 기반 보정 후처리, 호출어 방식</td></tr><tr><td>명령이 아닌 손짓도 인식됨</td><td>손바닥/주먹으로 일시 정지하는 모션 도입</td></tr><tr><td>어두운 환경에서 FPS 10~13으로 하락</td><td>대시보드 경고 표시와 사용 가이드</td></tr></tbody></table></div>
