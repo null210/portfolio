@@ -37,6 +37,8 @@
         <a href="#dongnebangne" class="nav-btn" data-tab="dongnebangne">동네방네</a>
         <a href="#custom-fairytale" class="nav-btn" data-tab="custom-fairytale">Custom Fairytale</a>
         <a href="#arkblock" class="nav-btn" data-tab="arkblock">ArkBlock</a>
+        <a href="#resume-auto" class="nav-btn" data-tab="resume-auto">이력서 자동화</a>
+        <a href="#zavic" class="nav-btn" data-tab="zavic">Zavic</a>
       </nav>
 
       <div class="nav-actions">
@@ -162,6 +164,34 @@
             <span>&rarr;</span>
           </div>
         </div>
+      
+        <div class="project-card" data-switch-tab="resume-auto">
+          <div class="card-header">
+            <span class="card-icon">🤖</span>
+            <h3 class="card-title">이력서 자동화</h3>
+            <p class="card-desc">내 기준을 한 번만 입력하면 LLM이 공고를 판정해 맞는 곳에만 이력서를 넣는 자동 지원 프로그램. 단계적 신뢰 안전장치 설계</p>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-item">⏱ 2026.11 ~ 2026.12</div>
+            <div class="card-meta-item">💼 기획·설계·안전 정책</div>
+          </div>
+          <div class="card-tags"><span class="tag-badge">Python</span><span class="tag-badge">Streamlit</span><span class="tag-badge">Playwright</span><span class="tag-badge">Claude API</span><span class="tag-badge">SQLite</span></div>
+          <div class="card-action"><span>자세히 보기</span><span>&rarr;</span></div>
+        </div>
+
+        <div class="project-card" data-switch-tab="zavic">
+          <div class="card-header">
+            <span class="card-icon">🖐</span>
+            <h3 class="card-title">Zavic (자빅)</h3>
+            <p class="card-desc">웹캠 손동작 에어마우스와 LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows/macOS 프로그램</p>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-item">⏱ 2026.11 ~ 2026.12</div>
+            <div class="card-meta-item">💼 기획·동작 설계·테스트</div>
+          </div>
+          <div class="card-tags"><span class="tag-badge">Python</span><span class="tag-badge">MediaPipe</span><span class="tag-badge">faster-whisper</span><span class="tag-badge">PySide6</span></div>
+          <div class="card-action"><span>자세히 보기</span><span>&rarr;</span></div>
+        </div>
       </div>
 
       <!-- Skills Section -->
@@ -189,6 +219,8 @@
               <li class="skill-item">Ollama (Local LLM)</li>
               <li class="skill-item">ElevenLabs (TTS API)</li>
               <li class="skill-item">데이터 전처리 파이프라인</li>
+              <li class="skill-item">LLM 판정 + 코드 규칙 결합 설계</li>
+              <li class="skill-item">MediaPipe / faster-whisper</li>
             </ul>
           </div>
 
@@ -898,11 +930,98 @@ sequenceDiagram
 
         <div class="page-navigation-bar">
           <a href="#custom-fairytale" class="page-nav-link" data-switch-tab="custom-fairytale">&larr; 이전 프로젝트: Custom Fairytale</a>
+          <a href="#resume-auto" class="page-nav-link" data-switch-tab="resume-auto">다음 프로젝트: 이력서 자동화 &rarr;</a>
+        </div>
+      </article>
+    </section>
+  
+    <section id="resume-auto" class="tab-content">
+      <article class="doc-article">
+        <div class="doc-header">
+          <h1>🤖 이력서 자동화 (사람인 이력서 자동 지원)</h1>
+          <p class="doc-tagline"><strong>“내가 중요하게 보는 것”을 한 번만 적어 두면, 공고를 읽고 판단해 맞는 곳에만 이력서를 넣어 주는 개인용 프로그램</strong></p>
+          <div class="badges-row"><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/LLM-Claude_API-D97757" alt="badge" /></div>
+        </div>
+        <h2>📌 프로젝트 개요</h2>
+        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>개발 기간</strong></td><td>2026.11 ~ 2026.12 (진행 중)</td></tr><tr><td><strong>팀 구성</strong></td><td><code>1인</code> (AI 에이전트 협업 하네스 코딩)</td></tr><tr><td><strong>내 역할</strong></td><td>기획 · 요구사항·안전 정책 결정 · 설계 · AI 에이전트 오케스트레이션</td></tr><tr><td><strong>규모</strong></td><td>Python 약 3.2만 줄(소스+테스트), 테스트 파일 50여 개</td></tr><tr><td><strong>상태</strong></td><td>구현 완료, 실제 첫 실행 전 (모든 테스트는 가짜 서비스 기준)</td></tr></tbody></table></div>
+        <h3>🎯 목적</h3>
+        <p>공고를 하나씩 찾아가며 비교하는 과정 자체가 문제라고 보고, 수집 → 필터 → 판정 → 지원까지 사람의 비교·평가 없이 끝나게 만드는 것을 목표로 했습니다.</p>
+        <hr />
+        <h2>🧰 기술 스택</h2>
+        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>기술</th><th>사용 목적</th></tr></thead><tbody><tr><td>Language</td><td>Python</td><td>전체 파이프라인</td></tr><tr><td>Web UI</td><td>Streamlit</td><td>로컬 온보딩·승인·대시보드</td></tr><tr><td>Browser 자동화</td><td>Playwright</td><td>사람인 즉시지원</td></tr><tr><td>LLM</td><td>Claude API</td><td>공고가 사용자 기준을 충족하는지 판정</td></tr><tr><td>Storage</td><td>SQLite</td><td>공고·판정·지원 기록</td></tr><tr><td>Mail</td><td>Gmail</td><td>이메일 지원, 요약·긴급 알림</td></tr><tr><td>Test</td><td>pytest + Fake 서비스</td><td>실제 접속 없이 전 경로 검증</td></tr></tbody></table></div>
+        <hr />
+        <h2>💡 핵심 설계</h2>
+        <h3>1. 사용자 정의 기준 판정 (최대 5개, 순서 = 우선순위)</h3>
+        <ul><li>판단 기준을 고정하지 않고 사용자가 직접 입력합니다. 어떤 사람은 연봉, 어떤 사람은 워라밸·통근 거리가 중요하기 때문입니다.</li>
+        <li>기준마다 <code>met / not_met / unknown</code>, 확신도, 공고 원문에서 <strong>그대로 복사한 근거 구</strong>를 출력하게 하고, 근거가 원문에 없으면 충족으로 인정하지 않습니다.</li>
+        <li>공고에 적혀 있지 않으면 <code>unknown</code>입니다. 연봉 미기재 공고에서 기업 평균연봉을 제시 연봉의 근거로 쓰지 않습니다.</li>
+        <li>LLM은 판정만 하고, 지원 여부는 코드 규칙이 최종 결정합니다.</li></ul>
+        <h3>2. 되돌릴 수 없는 행동에 대한 겹겹의 안전장치</h3>
+        <ul><li><strong>연습 모드가 기본값</strong> (기록만, 메일은 <code>.eml</code> 초안)</li>
+        <li>하루 상한 · 같은 회사 재지원 금지 · 정지 스위치 · 트립와이어 시 자동 정지와 긴급 알림</li>
+        <li><strong>단계적 신뢰</strong>: 연습 기간(3일·20건) 통과 후 승인 모드 → 완전 자동. 완전 자동도 즉시 제출이 아닌 <strong>예약(기본 12시간 뒤) 후 취소 가능</strong></li>
+        <li>안전을 느슨하게 하는 설정 변경은 확인 체크 필수</li></ul>
+        <h3>3. 외부 입력(공고) 방어</h3>
+        <p>외부 이력서 링크를 열지 않고 메일 본문에 글자 그대로만 쓰며, 발송 전 주소·사기 신호·빈칸·첨부를 코드로 검증합니다. 알려진 한계(평범한 문장으로 거짓말하는 공고)는 문서에 명시했습니다.</p>
+        <h3>4. 온보딩 vs 설정 책임 분리</h3>
+        <p>온보딩은 “나는 무엇을 원하는가”, 설정은 “프로그램을 어떻게 굴릴 것인가”입니다. 항목 소유는 표와 테스트가 강제해, 양쪽에 있거나 어느 쪽에도 없으면 테스트가 실패합니다.</p>
+        <h3>5. 하네스 코딩 (멀티 에이전트 개발)</h3>
+        <p>설계 · 조사 · 구현 · 안전 리뷰(다른 AI) · 오케스트레이터가 작업 보드와 보고서로 소통했고, 안전 관련 변경은 리뷰를 여러 번 거친 뒤 병합했습니다.</p>
+        <hr />
+        <h2>🔥 어려웠던 점 / 해결 방법</h2>
+        <div class="table-wrapper"><table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>사람인 API 키가 며칠이 지나도 승인되지 않음</td><td>공고 주소를 모아 넣는 “공고 가져오기” 경로 추가 (직접 크롤링은 약관 위험으로 보류)</td></tr><tr><td>튜닝·피드백 화면이 “공고를 하나씩 평가”하라고 요구해 목적과 충돌</td><td>피드백·튜닝·점수·가중치를 제거하고 사용자 정의 기준 방식으로 교체</td></tr><tr><td>설정 화면에 온보딩 내용이 뒤섞여 이해하기 어려움</td><td>온보딩/설정 역할 분리, 가상 인물 데모 환경 제공</td></tr><tr><td>승인이 여러 단계로 흩어져 번거로움</td><td>승인 한 번으로 메일 발송과 이력서 제출까지 통합</td></tr></tbody></table></div>
+        <hr />
+        <h2>🌱 결과 및 배운 점</h2>
+        <ul><li>요구사항이 바뀔 때마다 무엇을 빼야 목적에 맞는지 먼저 결정하고 기능을 삭제하는 경험을 했습니다.</li><li>LLM은 판정, 코드는 결정과 안전이라는 책임 분리가 자동화 신뢰성의 핵심임을 배웠습니다.</li><li>사람인 실제 화면, Gmail 로그인, 첫 실제 실행은 아직 확인하지 못했고, 사람인 약관상 계정 제재 가능성이 남아 있습니다.</li></ul>
+        <div class="page-navigation-bar">
+          <a href="#arkblock" class="page-nav-link" data-switch-tab="arkblock">&larr; 이전 프로젝트: ArkBlock</a>
+          <a href="#zavic" class="page-nav-link" data-switch-tab="zavic">다음 프로젝트: Zavic &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="zavic" class="tab-content">
+      <article class="doc-article">
+        <div class="doc-header">
+          <h1>🖐 Zavic (자빅)</h1>
+          <p class="doc-tagline"><strong>웹캠 손동작 에어마우스 + LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows / macOS 프로그램</strong></p>
+          <div class="badges-row"><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="badge" /><img src="https://img.shields.io/badge/MediaPipe-0097A7" alt="badge" /><img src="https://img.shields.io/badge/faster--whisper-412991" alt="badge" /><img src="https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white" alt="badge" /></div>
+        </div>
+        <h2>📌 프로젝트 개요</h2>
+        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>개발 기간</strong></td><td>2026.11 ~ 2026.12</td></tr><tr><td><strong>팀 구성</strong></td><td><code>1인</code> (AI 코딩 에이전트 활용)</td></tr><tr><td><strong>내 역할</strong></td><td>기획 · 동작/명령 정책 결정 · 사용자 테스트 기반 개선 · UI 방향 설계</td></tr><tr><td><strong>지원 환경</strong></td><td>Windows 10/11, macOS (GPU 없는 일반 CPU)</td></tr></tbody></table></div>
+        <h3>🎯 목적</h3>
+        <p>웹캠으로 손을 인식해 마우스·창 배치를 제어하고, “자빅아, 메모장 켜줘”처럼 말하면 같은 말은 항상 같은 동작을 하는 비서를 만드는 것입니다.</p>
+        <hr />
+        <h2>🧰 기술 스택</h2>
+        <div class="table-wrapper"><table><thead><tr><th>구분</th><th>기술</th><th>사용 목적</th></tr></thead><tbody><tr><td>Hand Tracking</td><td>MediaPipe, OpenCV</td><td>손 랜드마크 인식</td></tr><tr><td>Speech</td><td>silero-vad, faster-whisper</td><td>음성 구간 검출, 한국어 인식</td></tr><tr><td>TTS</td><td>edge-tts, pyttsx3</td><td>음성 응답</td></tr><tr><td>UI</td><td>PySide6</td><td>대시보드, 상태 오브 오버레이</td></tr><tr><td>OS 제어</td><td>pycaw, pyautogui, os_adapter</td><td>볼륨·창·앱 제어 (OS별 분리)</td></tr><tr><td>Packaging</td><td>PyInstaller</td><td>설치 없이 실행하는 exe</td></tr></tbody></table></div>
+        <hr />
+        <h2>💡 핵심 설계</h2>
+        <h3>1. “LLM을 쓰지 않는다”는 결정</h3>
+        <ul><li>초기 명세는 로컬 LLM 대화형 비서였지만 <strong>명령은 규칙으로, 지식은 위키로</strong> 방향을 바꿨습니다.</li>
+        <li>명령은 <code>Skill</code> 클래스 하나이며, 새 명령은 클래스 추가와 라우터 등록만으로 확장됩니다.</li>
+        <li>지식 질문은 생성하지 않고 Wikipedia·나무위키 문장을 읽고 출처를 말하므로 거짓 정보가 생기지 않습니다. 날씨(기상청)·뉴스도 실제 데이터를 조회합니다.</li></ul>
+        <h3>2. 에어마우스 동작 설계</h3>
+        <ul><li>검지로 커서 이동 → 엄지-중지 터치로 클릭 (터치 중 커서 고정)</li>
+        <li>검지+중지 이동 = 휴대폰식 스크롤(관성 포함), 세·네 손가락 스와이프 = 창 2·3분할 (두 번 스와이프 시 70:30)</li>
+        <li>거리를 <strong>손바닥 길이 단위</strong>로 측정해 카메라와의 거리에 관계없이 같은 감도를 유지합니다.</li>
+        <li>동작 하나가 <code>Motion</code> 클래스이고, 가짜 OS·가짜 시계로 카메라 없이 시나리오 테스트합니다.</li></ul>
+        <h3>3. 위험한 명령은 되묻기</h3>
+        <p>종료·재시작은 확인 후 30초 카운트다운(“종료 취소”로 중단), 앱 종료는 강제 종료 없이 정중히 닫기, 파일 열기는 문서·이미지·미디어만 허용하고 탐색기는 닫지 않습니다.</p>
+        <h3>4. OS 종속 코드 분리</h3>
+        <p>OS 호출을 <code>os_adapter/</code>(windows / macos)에 모아 macOS 이식 비용을 줄였습니다.</p>
+        <hr />
+        <h2>🔥 어려웠던 점 / 해결 방법</h2>
+        <div class="table-wrapper"><table><thead><tr><th>문제</th><th>해결</th></tr></thead><tbody><tr><td>손가락 튕기기 클릭 오인식, 모션이 둔함</td><td>클릭을 “가리킨 뒤 엄지-중지 터치”로 변경, 터치 중 커서 고정</td></tr><tr><td>클릭이 씹히고 포인터만 움직임</td><td>사용자 테스트로 재현 후 클릭 판정 로직 개선</td></tr><tr><td>“메모장 켜줘”에 브라우저·유튜브까지 실행됨</td><td>명령 라우팅과 허용 목록 방식 정비</td></tr><tr><td>명령 후 알아들었는지 몰라 반복 입력(중복 실행 가설)</td><td>상태 오브와 음성 응답으로 가설 검증</td></tr><tr><td>음성 인식 정확도 낮음, 사람 많은 곳에서 느림</td><td>인식 모델 교체, VAD·자모 기반 보정 후처리, 호출어 방식</td></tr><tr><td>명령이 아닌 손짓도 인식됨</td><td>손바닥/주먹으로 일시 정지하는 모션 도입</td></tr><tr><td>어두운 환경에서 FPS 10~13으로 하락</td><td>대시보드 경고 표시와 사용 가이드</td></tr></tbody></table></div>
+        <hr />
+        <h2>🌱 결과 및 배운 점</h2>
+        <ul><li>요구사항을 “추가”뿐 아니라 “LLM 제거”처럼 빼는 결정으로 단순화하고 신뢰성을 높였습니다.</li><li>사용자 테스트의 증상을 가설로 세우고 상태 표시로 검증하는 과정을 거쳤습니다.</li><li>모션·명령을 클래스 단위로 쪼개고 가짜 환경 테스트를 두어 확장과 회귀 확인이 쉬운 구조를 경험했습니다.</li></ul>
+        <div class="page-navigation-bar">
+          <a href="#resume-auto" class="page-nav-link" data-switch-tab="resume-auto">&larr; 이전 프로젝트: 이력서 자동화</a>
           <a href="#overview" class="page-nav-link" data-switch-tab="overview">처음으로 가기 &uarr;</a>
         </div>
       </article>
     </section>
-  </main>
+</main>
 
   <!-- Image Lightbox Modal -->
   <div class="lightbox-modal" id="lightboxModal">
