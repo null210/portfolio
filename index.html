@@ -85,114 +85,32 @@
 
       <!-- Projects Section -->
       <h2 class="section-title">📂 프로젝트 목록</h2>
-      <div class="projects-grid">
-        <!-- Project Card 1: 동네방네 -->
-        <div class="project-card" data-switch-tab="dongnebangne">
-          <div class="card-header">
-            <span class="card-icon">📌</span>
-            <h3 class="card-title">동네방네 (Every Corner)</h3>
-            <p class="card-desc">
-              친구·동아리 구성원이 "언제, 어디서 만날지"를 한곳에서 정하는 실시간 약속 및 장소 조율 웹 서비스
-            </p>
-          </div>
-          <div class="card-meta">
-            <div class="card-meta-item">⏱ 2026.08 ~ 2026.09</div>
-            <div class="card-meta-item">💼 백엔드 전담</div>
-          </div>
-          <div class="card-tags">
-            <span class="tag-badge">.NET 8</span>
-            <span class="tag-badge">ASP.NET Core</span>
-            <span class="tag-badge">PostgreSQL</span>
-            <span class="tag-badge">EF Core 8</span>
-            <span class="tag-badge">SignalR</span>
-            <span class="tag-badge">Docker</span>
-          </div>
-          <div class="card-action">
-            <span>자세히 보기</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Project Card 2: Custom Fairytale -->
-        <div class="project-card" data-switch-tab="custom-fairytale">
-          <div class="card-header">
-            <span class="card-icon">🧚</span>
-            <h3 class="card-title">Custom Fairytale</h3>
-            <p class="card-desc">
-              아이의 취향을 입력하면 맞춤형 동화 텍스트, 삽화, 음성(mp3)을 생성해 한 권의 책으로 제공하는 AI 서비스
-            </p>
-          </div>
-          <div class="card-meta">
-            <div class="card-meta-item">⏱ 2025.09 ~ 2025.12</div>
-            <div class="card-meta-item">💼 기획·설계·백엔드</div>
-          </div>
-          <div class="card-tags">
-            <span class="tag-badge">ASP.NET Core</span>
-            <span class="tag-badge">C#</span>
-            <span class="tag-badge">Flutter</span>
-            <span class="tag-badge">Ollama (LLM)</span>
-            <span class="tag-badge">ElevenLabs (TTS)</span>
-            <span class="tag-badge">SQLite</span>
-          </div>
-          <div class="card-action">
-            <span>자세히 보기</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Project Card 3: ArkBlock -->
-        <div class="project-card" data-switch-tab="arkblock">
-          <div class="card-header">
-            <span class="card-icon">🧩</span>
-            <h3 class="card-title">ArkBlock</h3>
-            <p class="card-desc">
-              블록 코딩을 활용한 딥러닝 모델 레이어 교육 솔루션으로 레이어 연결 검증 및 데이터 전처리 파이프라인 구현
-            </p>
-          </div>
-          <div class="card-meta">
-            <div class="card-meta-item">⏱ 2025.06 ~ 2025.08</div>
-            <div class="card-meta-item">💼 검증 로직·전처리 설계</div>
-          </div>
-          <div class="card-tags">
-            <span class="tag-badge">Java</span>
-            <span class="tag-badge">Python</span>
-            <span class="tag-badge">Keras</span>
-            <span class="tag-badge">Svelte</span>
-            <span class="tag-badge">Optuna</span>
-          </div>
-          <div class="card-action">
-            <span>자세히 보기</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-      
-        <div class="project-card" data-switch-tab="resume-auto">
-          <div class="card-header">
-            <span class="card-icon">🤖</span>
-            <h3 class="card-title">채용 공고 분석·이메일 지원</h3>
-            <p class="card-desc">사용자 기준으로 공고를 판정하고, 근거 검증·승인 후 이메일 지원까지 잇는 도구</p>
-          </div>
-          <div class="card-meta">
-            <div class="card-meta-item">⏱ 2026.11 ~ 2026.12</div>
-            <div class="card-meta-item">💼 기획·설계·안전 정책</div>
-          </div>
-          <div class="card-tags"><span class="tag-badge">Python</span><span class="tag-badge">Streamlit</span><span class="tag-badge">Claude API</span><span class="tag-badge">SQLite</span></div>
-          <div class="card-action"><span>자세히 보기</span><span>&rarr;</span></div>
-        </div>
-
-        <div class="project-card" data-switch-tab="zavic">
-          <div class="card-header">
-            <span class="card-icon">🖐</span>
-            <h3 class="card-title">Zavic (자빅)</h3>
-            <p class="card-desc">웹캠 손동작 에어마우스와 LLM 없는 규칙 기반 음성 비서로 PC를 제어하는 Windows 프로그램</p>
-          </div>
-          <div class="card-meta">
-            <div class="card-meta-item">⏱ 2026.11 ~ 2026.12</div>
-            <div class="card-meta-item">💼 기획·동작 설계·테스트</div>
-          </div>
-          <div class="card-tags"><span class="tag-badge">Python</span><span class="tag-badge">MediaPipe</span><span class="tag-badge">faster-whisper</span><span class="tag-badge">PySide6</span></div>
-          <div class="card-action"><span>자세히 보기</span><span>&rarr;</span></div>
-        </div>
+      <div class="project-list">
+        <a href="#dongnebangne" class="project-list-item" data-switch-tab="dongnebangne">
+          <span class="project-list-name">📌 동네방네 (Every Corner)</span>
+          <span class="project-list-desc">친구·동아리의 약속 시간과 장소를 실시간으로 정하는 웹 서비스</span>
+          <span class="project-list-go">바로가기 &darr;</span>
+        </a>
+        <a href="#custom-fairytale" class="project-list-item" data-switch-tab="custom-fairytale">
+          <span class="project-list-name">🧚 Custom Fairytale</span>
+          <span class="project-list-desc">아이 취향으로 동화 글·삽화·음성을 만들어 주는 AI 서비스</span>
+          <span class="project-list-go">바로가기 &darr;</span>
+        </a>
+        <a href="#arkblock" class="project-list-item" data-switch-tab="arkblock">
+          <span class="project-list-name">🧩 ArkBlock</span>
+          <span class="project-list-desc">블록 코딩으로 딥러닝 레이어를 배우는 교육 솔루션</span>
+          <span class="project-list-go">바로가기 &darr;</span>
+        </a>
+        <a href="#resume-auto" class="project-list-item" data-switch-tab="resume-auto">
+          <span class="project-list-name">🤖 채용 공고 분석·이메일 지원</span>
+          <span class="project-list-desc">내 기준으로 공고를 판정하고 이메일 지원까지 잇는 도구</span>
+          <span class="project-list-go">바로가기 &darr;</span>
+        </a>
+        <a href="#zavic" class="project-list-item" data-switch-tab="zavic">
+          <span class="project-list-name">🖐 Zavic (자빅)</span>
+          <span class="project-list-desc">손동작과 음성으로 PC를 제어하는 프로그램</span>
+          <span class="project-list-go">바로가기 &darr;</span>
+        </a>
       </div>
 
       <!-- Skills Section -->

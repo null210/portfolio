@@ -902,3 +902,68 @@ footer {
     font-size: 0.85rem;
   }
 }
+
+/* Project list (overview) */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  margin-bottom: 3.5rem;
+  overflow: hidden;
+}
+
+.project-list-item {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.9fr) 2fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s ease;
+}
+
+.project-list-item:last-child {
+  border-bottom: none;
+}
+
+.project-list-item:hover {
+  background-color: var(--bg-secondary, rgba(127, 127, 127, 0.08));
+}
+
+.project-list-name {
+  font-weight: 700;
+}
+
+.project-list-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.project-list-go {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .project-list-item {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+
+@media print {
+  .project-list-go {
+    display: none;
+  }
+}
+
+/* Keep section titles below the sticky header when jumping to them */
+.tab-content {
+  scroll-margin-top: 5rem;
+}
