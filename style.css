@@ -207,10 +207,14 @@ main {
   display: block;
 }
 
+.print-summary {
+  display: none;
+}
+
 @media print {
   @page {
     size: A4;
-    margin: 15mm;
+    margin: 14mm 15mm 16mm;
   }
 
   html[data-theme="dark"] {
@@ -231,7 +235,8 @@ main {
   body {
     background: #fff !important;
     color: #111827 !important;
-    font-size: 10pt;
+    font-size: 9.5pt;
+    line-height: 1.5;
     min-height: 0;
   }
 
@@ -255,25 +260,160 @@ main {
     padding: 0;
   }
 
+  .hero-section {
+    padding: 0 0 0.8rem;
+    margin-bottom: 0.9rem;
+    border-top: 0;
+    border-bottom: 1px solid #cbd5e1;
+  }
+
+  .hero-badge {
+    margin-bottom: 0.4rem;
+    font-size: 8pt;
+  }
+
+  .hero-title {
+    max-width: none;
+    margin-bottom: 0.5rem;
+    font-size: 21pt;
+    line-height: 1.25;
+  }
+
+  .hero-subtitle {
+    max-width: none;
+    margin-bottom: 0;
+    font-size: 9.5pt;
+    line-height: 1.5;
+  }
+
+  .print-summary {
+    display: block;
+    margin: 0.7rem 0 1rem;
+    padding: 0.75rem 1rem;
+    border-left: 2px solid #334155;
+    background: #f8fafc !important;
+    break-inside: avoid;
+  }
+
+  .print-summary h2 {
+    margin: 0 0 0.3rem;
+    font-size: 10pt;
+  }
+
+  .print-summary ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.2rem 1.25rem;
+    padding-left: 1rem;
+    font-size: 8.5pt;
+  }
+
+  .section-title {
+    margin: 0.8rem 0 0.4rem;
+    font-size: 12pt;
+  }
+
+  .project-hashtags {
+    gap: 0.25rem 1rem;
+    margin-bottom: 0;
+  }
+
+  .project-hashtag {
+    font-size: 9pt;
+  }
+
   .tab-content,
   .tab-content.active {
     display: block !important;
     animation: none;
   }
 
-  .doc-article,
   .project-card,
   .diagram-container,
   .doc-img-container,
-  table,
   blockquote {
     break-inside: avoid;
     box-shadow: none !important;
   }
 
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid-page;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    break-inside: auto;
+    font-size: 8.5pt;
+  }
+
+  .table-wrapper {
+    overflow: visible;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr,
+  th,
+  td {
+    break-inside: avoid;
+  }
+
+  th,
+  td {
+    padding: 0.35rem 0.45rem;
+  }
+
+  img,
+  svg,
+  pre,
+  blockquote {
+    max-width: 100%;
+  }
+
+  img {
+    max-height: 230mm;
+    break-inside: avoid;
+  }
+
   .doc-article {
-    padding: 1rem 0;
+    padding: 0.5rem 0;
     border: 0;
+  }
+
+  .project-summary {
+    break-inside: avoid;
+  }
+
+  .doc-header {
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.6rem;
+  }
+
+  .doc-header h1 {
+    font-size: 19pt;
+    line-height: 1.25;
+  }
+
+  .doc-article h2 {
+    margin-top: 1rem;
+    font-size: 13pt;
+  }
+
+  .doc-article h3 {
+    margin-top: 0.7rem;
+    font-size: 10.5pt;
+  }
+
+  .doc-article p,
+  .doc-article li {
+    orphans: 3;
+    widows: 3;
   }
 
   #dongnebangne,
@@ -927,6 +1067,23 @@ footer {
 
 .project-hashtag:hover {
   text-decoration: underline;
+}
+
+.project-summary {
+  max-width: 820px;
+}
+
+.project-summary-stack {
+  margin-top: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.project-detail-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding-bottom: 0.15rem;
+  border-bottom: 1px solid currentColor;
+  font-weight: 700;
 }
 
 /* Keep section titles below the sticky header when jumping to them */
