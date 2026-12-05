@@ -211,6 +211,10 @@ main {
   display: none;
 }
 
+.print-github-profile {
+  display: none;
+}
+
 @media print {
   @page {
     size: A4;
@@ -314,12 +318,29 @@ main {
   }
 
   .project-hashtags {
-    gap: 0.25rem 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem 1rem;
     margin-bottom: 0;
   }
 
   .project-hashtag {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     font-size: 9pt;
+  }
+
+  .print-github-profile {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 8pt;
+    font-weight: 600;
+  }
+
+  .print-github-profile a {
+    color: #475569;
+    text-decoration: none;
   }
 
   .tab-content,
